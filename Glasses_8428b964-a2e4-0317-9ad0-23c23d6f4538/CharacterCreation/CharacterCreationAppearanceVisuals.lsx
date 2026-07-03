@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="CharacterCreationAppearanceVisuals">
+        <node id="root">
+            <children>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9980108dg52aegcbd4g0ee4gc773402b0876" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="69c874bf-1235-4feb-a370-62d41d766684"/>
+                    <attribute id="VisualResource" type="guid" value="6958acef-0316-44e4-877e-e2924a834eb3"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hff5f292bg2d8ag909dgee5ag144cc44b7b82" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="877d8414-9695-4405-9e11-50671838f564"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf5adcc7ag3121gfb2dga5f8g3e5b734b14ba" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="7154e6d0-9e16-439d-9de2-28483fd630bb"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hed61919fg5404gb831ga3afg6472edcf1839" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="db45d1bb-b041-4121-ad3f-420c7acc5898"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6e615219g02f4g3b56g89d8g9e6aa8588fa0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="d4c6b6e9-4ba1-4317-a101-7bf4d04dad04"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb0aa61begdcf8ge331g6de5g1263db585cd0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="423ef18d-9458-44b2-85b7-f4d5b48d2ec9"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd8afcdeeg6269g4453g2047gbc2862dc2cff" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="42e880f0-c053-4eeb-8f81-1e52434f7e96"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h019fc137g4738g5c9dg2c67g293df66028a9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="b0142846-ebfe-447c-9e05-1e06570dac41"/>
+                    <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h04abe0e2g3561g937ag37d3gd0b939f3f04f" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="bbc95f09-51a0-4c22-9565-2b10ec83687f"/>
+                    <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h65b7b4e4gd0dcg2166g36afga2d48c8e5878" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="8851b37a-25cb-4978-8cc9-b5dc9dff3567"/>
+                    <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="he0ed28fdg3de3gc267ga15dg7aeb0b3f70f0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
+                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="UUID" type="guid" value="99f0cb02-56fe-4197-bdda-df3b866aca6f"/>
+                    <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
