@@ -9,8 +9,8 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h9980108dg52aegcbd4g0ee4gc773402b0876" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="69c874bf-1235-4feb-a370-62d41d766684"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="cd51186b-f3ac-48ad-b42e-24945d37af34"/>
                     <attribute id="VisualResource" type="guid" value="6958acef-0316-44e4-877e-e2924a834eb3"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -18,8 +18,8 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hff5f292bg2d8ag909dgee5ag144cc44b7b82" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="877d8414-9695-4405-9e11-50671838f564"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="919188a6-59a8-4488-8e92-ec8aef688303"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -27,8 +27,8 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hf5adcc7ag3121gfb2dga5f8g3e5b734b14ba" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="7154e6d0-9e16-439d-9de2-28483fd630bb"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="f6bd0771-d6dd-4b32-afa6-cd556989ee20"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -36,8 +36,8 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hed61919fg5404gb831ga3afg6472edcf1839" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="db45d1bb-b041-4121-ad3f-420c7acc5898"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="e65730b0-6615-41ef-87b5-7c8a6513e66a"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -45,8 +45,8 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h6e615219g02f4g3b56g89d8g9e6aa8588fa0" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="d4c6b6e9-4ba1-4317-a101-7bf4d04dad04"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="c94ca5f6-075f-48e1-aec3-ce48ed7902f2"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -54,8 +54,8 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hb0aa61begdcf8ge331g6de5g1263db585cd0" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="423ef18d-9458-44b2-85b7-f4d5b48d2ec9"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="6f5f9f13-01b4-4023-b23d-0eb69c1b2dd1"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -63,8 +63,8 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hd8afcdeeg6269g4453g2047gbc2862dc2cff" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="42e880f0-c053-4eeb-8f81-1e52434f7e96"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="df121281-105a-4d57-abf1-bf184c87b91a"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -72,8 +72,8 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h019fc137g4738g5c9dg2c67g293df66028a9" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="b0142846-ebfe-447c-9e05-1e06570dac41"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="ce034e4e-8082-426f-8771-d09cd30a97d2"/>
                     <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -81,8 +81,8 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h04abe0e2g3561g937ag37d3gd0b939f3f04f" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="bbc95f09-51a0-4c22-9565-2b10ec83687f"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="f626d71b-b77e-4d16-8d79-91d0084871bf"/>
                     <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -90,8 +90,8 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h65b7b4e4gd0dcg2166g36afga2d48c8e5878" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="8851b37a-25cb-4978-8cc9-b5dc9dff3567"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="da70e719-95f0-496d-b614-803fb0b593a0"/>
                     <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
                 </node>
                 <node id="CharacterCreationAppearanceVisual">
@@ -99,8 +99,305 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="he0ed28fdg3de3gc267ga15dg7aeb0b3f70f0" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
-                    <attribute id="UUID" type="guid" value="99f0cb02-56fe-4197-bdda-df3b866aca6f"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornTop"/>
+                    <attribute id="UUID" type="guid" value="1b594cbc-44ba-464a-8bbc-9fc001d67e7a"/>
+                    <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9980108dg52aegcbd4g0ee4gc773402b0876" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="78d427b1-893d-429a-8c49-3562302fd7ad"/>
+                    <attribute id="VisualResource" type="guid" value="6958acef-0316-44e4-877e-e2924a834eb3"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hff5f292bg2d8ag909dgee5ag144cc44b7b82" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="421a001f-9b7c-4bcb-856a-8bc21a760944"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf5adcc7ag3121gfb2dga5f8g3e5b734b14ba" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="4f83cfb1-9bc9-444e-a59a-4b7745eea787"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hed61919fg5404gb831ga3afg6472edcf1839" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="c4f78bd0-facf-45dc-a4c3-8faed565185f"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6e615219g02f4g3b56g89d8g9e6aa8588fa0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="bb52933d-125f-4986-9d7c-29d597e2c30c"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb0aa61begdcf8ge331g6de5g1263db585cd0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="644d2e1d-e723-4204-9b93-6b2e692f6173"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd8afcdeeg6269g4453g2047gbc2862dc2cff" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="94becaf6-5005-4bff-9cac-4457368dc716"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h019fc137g4738g5c9dg2c67g293df66028a9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="4e078429-03f7-4214-9c41-695f1f68ddb4"/>
+                    <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h04abe0e2g3561g937ag37d3gd0b939f3f04f" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="e302269a-2772-42c0-ab5d-2c97f32c6aac"/>
+                    <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h65b7b4e4gd0dcg2166g36afga2d48c8e5878" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="5c7d0048-2371-4254-9094-20409c8a615b"/>
+                    <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="he0ed28fdg3de3gc267ga15dg7aeb0b3f70f0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornChin"/>
+                    <attribute id="UUID" type="guid" value="9cc5667c-e172-45ba-a16c-c146278d6e45"/>
+                    <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9980108dg52aegcbd4g0ee4gc773402b0876" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="02accc06-d953-4818-8662-c1b55a346133"/>
+                    <attribute id="VisualResource" type="guid" value="6958acef-0316-44e4-877e-e2924a834eb3"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hff5f292bg2d8ag909dgee5ag144cc44b7b82" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="42fb46b4-7a37-43da-874e-3bd871ac306d"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf5adcc7ag3121gfb2dga5f8g3e5b734b14ba" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="56edc1b6-f24f-4a3e-aa2d-aaec56f980a7"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hed61919fg5404gb831ga3afg6472edcf1839" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="4555d23a-f648-4e28-98ec-e042954856fe"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6e615219g02f4g3b56g89d8g9e6aa8588fa0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="704b499b-9bd9-44cc-b207-b7648c8d2cb4"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb0aa61begdcf8ge331g6de5g1263db585cd0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="abeca707-2499-4e92-a220-0eb4cf97456c"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd8afcdeeg6269g4453g2047gbc2862dc2cff" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="84eb0ff0-427d-4601-84f2-f433787710c9"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h019fc137g4738g5c9dg2c67g293df66028a9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="5ee95684-1189-4b1e-a860-d08561cae4f2"/>
+                    <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h04abe0e2g3561g937ag37d3gd0b939f3f04f" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="9c82cdb7-980d-4741-b6ef-526aebf02630"/>
+                    <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h65b7b4e4gd0dcg2166g36afga2d48c8e5878" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="0c3d8efc-30fe-44c1-8844-a3e114b554e0"/>
+                    <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="he0ed28fdg3de3gc267ga15dg7aeb0b3f70f0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
+                    <attribute id="SlotName" type="FixedString" value="DragonbornJaw"/>
+                    <attribute id="UUID" type="guid" value="4a5f888e-a6b6-4dd6-a705-f235567a2f01"/>
+                    <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9980108dg52aegcbd4g0ee4gc773402b0876" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="ba47a3a8-441c-4c69-aeeb-c4e50b65f9f5"/>
+                    <attribute id="VisualResource" type="guid" value="6958acef-0316-44e4-877e-e2924a834eb3"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hff5f292bg2d8ag909dgee5ag144cc44b7b82" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="d48f48e3-5efa-4b44-ab7e-b707450fbd52"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf5adcc7ag3121gfb2dga5f8g3e5b734b14ba" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="de9421fa-c430-41c0-a494-0ec86d727467"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hed61919fg5404gb831ga3afg6472edcf1839" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="e012d133-bf4e-4439-92ce-e156c22864fe"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6e615219g02f4g3b56g89d8g9e6aa8588fa0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="8b28ff1e-fcfb-45da-9030-8dcc3f1d00a4"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb0aa61begdcf8ge331g6de5g1263db585cd0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="0fe158ec-18b3-4640-ab6f-ac62eba482b0"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd8afcdeeg6269g4453g2047gbc2862dc2cff" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="7fac8398-6e81-4859-8d1e-0cc50d24ceb1"/>
+                    <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h019fc137g4738g5c9dg2c67g293df66028a9" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="e02fd438-2791-4565-ab9f-9e3e26e12298"/>
+                    <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h04abe0e2g3561g937ag37d3gd0b939f3f04f" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="03c78663-63c1-4545-bf72-33d7d1a7fbb0"/>
+                    <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h65b7b4e4gd0dcg2166g36afga2d48c8e5878" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="e86e4e56-d03e-495e-afa7-1c1c920762e6"/>
+                    <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="he0ed28fdg3de3gc267ga15dg7aeb0b3f70f0" version="1"/>
+                    <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="UUID" type="guid" value="d6bc7f45-0cb3-4760-a7d2-376f192f397a"/>
                     <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
                 </node>
             </children>
