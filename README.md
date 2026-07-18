@@ -6,6 +6,51 @@ This repo holds the **asset side** of the work (meshes, naming, icon mannequin r
 
 ---
 
+## CRITICAL — How to put this into the Toolkit mod folder
+
+**Do NOT drag the entire git repo 1:1 into the Glasses mod Data folder.**  
+That dumps `tools/`, `Variants/`, `.git/`, README, scripts, etc. into places Toolkit will try to load and will break / crash the project.
+
+### Do this instead
+
+1. Close Toolkit completely.
+2. Open **your existing Glasses mod folder** (the one under BG3 `Data` / Mods that Toolkit opens — NOT BrokenRuneHorns).
+3. **Delete junk that should never have been copied in**, if present:
+   - `tools`
+   - `Variants`
+   - `.git`
+   - `README.md`
+   - `_quarantine_generated_visuals` (if any)
+   - `Generated_OFF` (if any)
+   - Any random repo-only folders sitting inside the mod
+4. Copy **only** these from the repo into the matching places in the Glasses mod:
+
+| From repo | Into Toolkit Glasses mod |
+|-----------|---------------------------|
+| Root `*.GR2` + `*.xml` (BASE + Dual_BASE) | Mod `Public\Glasses_<uuid>\` (same place existing glasses GR2s live) |
+| Root `GlassesRound_*.dds` | Same Public glasses folder (with other textures) |
+| `Content\[PAK]_Glasses\*.lsf` | Mod’s Content / resource pack for Glasses (same place other `.lsf` visuals already are) |
+| `CharacterCreation\*.lsx` | Mod CharacterCreation folder |
+| `RootTemplates\*.lsf` | Mod RootTemplates folder |
+| `Localization\English\loca.xml` | Mod Localization\English\ |
+| `Assets\` | Mod Assets\ (if your project already uses that layout) |
+| `Generated\Public\Glasses_<uuid>\` | Mod `Generated\Public\Glasses_<uuid>\` (only if that path already exists in your project) |
+
+5. **Overwrite** when names match. Do not leave old broken copies next to new ones.
+6. Re-open the **Glasses** project in Toolkit (not BrokenRuneHorns).
+
+### Never copy into the live mod
+- `tools\`
+- `Variants\` (keep in git only until you intentionally import meshes later)
+- `.git\`
+- `README.md`
+- Anything named quarantine / `_OFF`
+
+### BrokenRuneHorns
+Glasses files do **not** go in BrokenRuneHorns. If glasses GR2s were dropped in `BrokenRuneHorns\...\Data\`, delete those glasses files from there.
+
+---
+
 ## What’s in this repo
 
 | Path | Role |
