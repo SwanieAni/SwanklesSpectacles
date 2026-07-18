@@ -4,10 +4,8 @@
     <region id="CharacterCreationIconSettings">
         <node id="root">
             <children>
-                <!-- HUM_M — Male Standard — Tail slot -->
                 <node id="CharacterCreationIconSetting">
                     <attribute id="BodyShape" type="uint8" value="0"/>
-                    <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="RootTemplate" type="guid" value="b8561c6c-a099-43fe-a2cc-b0f621d9e76b"/>
                     <attribute id="UUID" type="guid" value="3e78c554-fbff-49de-a0c0-0a676238fd80"/>
                     <children>
@@ -20,58 +18,8 @@
                         </node>
                     </children>
                 </node>
-                <!-- HUM_F — Female Standard — Tail slot -->
                 <node id="CharacterCreationIconSetting">
                     <attribute id="BodyShape" type="uint8" value="0"/>
-                    <attribute id="BodyType" type="uint8" value="1"/>
-                    <attribute id="RootTemplate" type="guid" value="f4aae5e2-a109-455b-8430-4884054ff8f6"/>
-                    <attribute id="UUID" type="guid" value="a1b2c3d4-e5f6-4789-a012-3456789abc01"/>
-                    <children>
-                        <node id="SlotNames">
-                            <children>
-                                <node id="SlotNames">
-                                    <attribute id="Name" type="LSString" value="Tail"/>
-                                </node>
-                            </children>
-                        </node>
-                    </children>
-                </node>
-                <!-- HUM_MS — Male Strong — Tail slot -->
-                <node id="CharacterCreationIconSetting">
-                    <attribute id="BodyShape" type="uint8" value="1"/>
-                    <attribute id="BodyType" type="uint8" value="0"/>
-                    <attribute id="RootTemplate" type="guid" value="477df677-fc3c-47a0-8761-64e937c8e169"/>
-                    <attribute id="UUID" type="guid" value="a1b2c3d4-e5f6-4789-a012-3456789abc02"/>
-                    <children>
-                        <node id="SlotNames">
-                            <children>
-                                <node id="SlotNames">
-                                    <attribute id="Name" type="LSString" value="Tail"/>
-                                </node>
-                            </children>
-                        </node>
-                    </children>
-                </node>
-                <!-- HUM_FS — Female Strong — Tail slot -->
-                <node id="CharacterCreationIconSetting">
-                    <attribute id="BodyShape" type="uint8" value="1"/>
-                    <attribute id="BodyType" type="uint8" value="1"/>
-                    <attribute id="RootTemplate" type="guid" value="2b87e2ca-a9f2-4853-8dcf-ceb61844dd96"/>
-                    <attribute id="UUID" type="guid" value="a1b2c3d4-e5f6-4789-a012-3456789abc03"/>
-                    <children>
-                        <node id="SlotNames">
-                            <children>
-                                <node id="SlotNames">
-                                    <attribute id="Name" type="LSString" value="Tail"/>
-                                </node>
-                            </children>
-                        </node>
-                    </children>
-                </node>
-                <!-- DGB_M — Dragonborn Male — Horns slot -->
-                <node id="CharacterCreationIconSetting">
-                    <attribute id="BodyShape" type="uint8" value="0"/>
-                    <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="HeadAppearanceUUID" type="guid" value="7c538187-8c7f-4557-b850-e41a870c394b"/>
                     <attribute id="RootTemplate" type="guid" value="356f0417-43a8-41be-b3d6-9d5b78c10a34"/>
                     <attribute id="UUID" type="guid" value="5e1fd440-924c-4936-8daf-6538fa3bde22"/>
@@ -85,13 +33,53 @@
                         </node>
                     </children>
                 </node>
-                <!-- DGB_F — Dragonborn Female — Horns slot -->
                 <node id="CharacterCreationIconSetting">
                     <attribute id="BodyShape" type="uint8" value="0"/>
-                    <attribute id="BodyType" type="uint8" value="1"/>
+                    <attribute id="RootTemplate" type="guid" value="f4aae5e2-a109-455b-8430-4884054ff8f6"/>
+                    <attribute id="UUID" type="guid" value="c3a1f8e2-6b4d-4c91-9e27-1a5d83f0b612"/>
+                    <children>
+                        <node id="SlotNames">
+                            <children>
+                                <node id="SlotNames">
+                                    <attribute id="Name" type="LSString" value="Tail"/>
+                                </node>
+                            </children>
+                        </node>
+                    </children>
+                </node>
+                <node id="CharacterCreationIconSetting">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="RootTemplate" type="guid" value="477df677-fc3c-47a0-8761-64e937c8e169"/>
+                    <attribute id="UUID" type="guid" value="d4b2e9f3-7c5e-4d02-af38-2b6e94c1a723"/>
+                    <children>
+                        <node id="SlotNames">
+                            <children>
+                                <node id="SlotNames">
+                                    <attribute id="Name" type="LSString" value="Tail"/>
+                                </node>
+                            </children>
+                        </node>
+                    </children>
+                </node>
+                <node id="CharacterCreationIconSetting">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="RootTemplate" type="guid" value="2b87e2ca-a9f2-4853-8dcf-ceb61844dd96"/>
+                    <attribute id="UUID" type="guid" value="e5c3f0a4-8d6f-4e13-b049-3c7fa5d2b834"/>
+                    <children>
+                        <node id="SlotNames">
+                            <children>
+                                <node id="SlotNames">
+                                    <attribute id="Name" type="LSString" value="Tail"/>
+                                </node>
+                            </children>
+                        </node>
+                    </children>
+                </node>
+                <node id="CharacterCreationIconSetting">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
                     <attribute id="HeadAppearanceUUID" type="guid" value="7c538187-8c7f-4557-b850-e41a870c394b"/>
                     <attribute id="RootTemplate" type="guid" value="2f4d3d8f-7a4b-48c8-8b68-b4c9d29daa7f"/>
-                    <attribute id="UUID" type="guid" value="a1b2c3d4-e5f6-4789-a012-3456789abc04"/>
+                    <attribute id="UUID" type="guid" value="f6d401b5-9e70-4f24-c15a-4d80b6e3c945"/>
                     <children>
                         <node id="SlotNames">
                             <children>

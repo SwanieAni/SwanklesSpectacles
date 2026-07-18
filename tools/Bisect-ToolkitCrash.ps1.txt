@@ -1,0 +1,23 @@
+# Bisect Toolkit crash: run steps in order, retest project open after each.
+# From repo root in PowerShell.
+
+# STEP A (already applied): fixed IconSettings (no XML comments, no BodyType)
+
+# STEP B - quarantine NEW root templates (keep only original 2)
+# $rt = "RootTemplates"
+# Move-Item "$rt\f4aae5e2-a109-455b-8430-4884054ff8f6.lsf" "$rt\_quarantine\" -Force
+# Move-Item "$rt\477df677-fc3c-47a0-8761-64e937c8e169.lsf" "$rt\_quarantine\" -Force
+# Move-Item "$rt\2b87e2ca-a9f2-4853-8dcf-ceb61844dd96.lsf" "$rt\_quarantine\" -Force
+# Move-Item "$rt\2f4d3d8f-7a4b-48c8-8b68-b4c9d29daa7f.lsf" "$rt\_quarantine\" -Force
+# Also trim IconSettings back to first 2 nodes if needed.
+
+# STEP C - quarantine generated VisualResources (keep Dual/BASE originals only)
+# $pak = "Content\[PAK]_Glasses"
+# $keep = Import-Csv Variants\visual_resource_guids.csv | Select -Expand VisualResourceGuid
+# New-Item -ItemType Directory -Force _quarantine_visuals | Out-Null
+# foreach ($g in $keep) { Move-Item -LiteralPath "$pak\$g.lsf" "_quarantine_visuals\" -Force }
+
+# STEP D - restore pre-variant CCAV from git if needed:
+# git checkout HEAD -- CharacterCreation/CharacterCreationAppearanceVisuals.lsx
+# (or keep a backup)
+
