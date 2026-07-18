@@ -1,4 +1,96 @@
 <?xml version="1.0" encoding="utf-8"?>
 <contentList>
     <content contentuid="h8f4e2a91g7c3dg4b12g9e06g1a2b3c4d5e6f7" version="1">No Glasses</content>
+<!-- GLASSES_VARIANT_NAMES_START -->
+    <content contentuid="he529dde6g4af2g4057g8516gdf29f9f54676" version="1">Black Frame / Clear Lenses</content>
+    <content contentuid="hb8185b9fg5b75g4b1fg92cag61bb23928de4" version="1">Black Frame / Black Lenses</content>
+    <content contentuid="h758c8d80g71a0g4b15g877cg644bd3bb3ce2" version="1">Black Frame / Amber Lenses</content>
+    <content contentuid="h8adee0b3g9913g41a3gaff9g07df3155989d" version="1">Black Frame / Red Lenses</content>
+    <content contentuid="hd1551ba3gb5feg4668g8d2dg4b78427b4a6f" version="1">Black Frame / Orange Lenses</content>
+    <content contentuid="ha483f004g08e8g4763gb8e1gf56038422b6a" version="1">Black Frame / Yellow Lenses</content>
+    <content contentuid="h8691a662g4b09g48b8gb4a3gda3b60f03bf3" version="1">Black Frame / Green Lenses</content>
+    <content contentuid="hb05ede12g4c1fg473fg8994gb6df92080256" version="1">Black Frame / Light Blue Lenses</content>
+    <content contentuid="hb5ddbb37g6c92g4875g818eg88ef6801f9ed" version="1">Black Frame / Dark Blue Lenses</content>
+    <content contentuid="hd8000272g7959g4185g8c0cgad322e269c23" version="1">Black Frame / Purple Lenses</content>
+    <content contentuid="ha6cd30e9g9053g43f5gadf4g28acddce7919" version="1">Black Frame / Pink Lenses</content>
+    <content contentuid="h976e1cfdge1f6g46ffgb095g8055c024a557" version="1">Black Frame / Gold Lenses</content>
+    <content contentuid="h78eba6baga94ag4cfbg9f59g8820c13a3528" version="1">Black Frame / Silver Lenses</content>
+    <content contentuid="hed412888gb3f0g45b0ga3b6ga40c41183734" version="1">Black Frame / Dual Blue/Red Lenses</content>
+    <content contentuid="h3beddf6bg2723g42d3ga0d8g64059f8b468c" version="1">Black Frame / Dual Pink/Yellow Lenses</content>
+    <content contentuid="h29351663gf1dfg49bega040g2b815c114cb6" version="1">Copper Frame / Clear Lenses</content>
+    <content contentuid="hd0dc8345g5bceg40bcga00egb7650d150c63" version="1">Copper Frame / Black Lenses</content>
+    <content contentuid="h3ecfc485g41bbg4b70g9903gcbed47c88df3" version="1">Copper Frame / Amber Lenses</content>
+    <content contentuid="h539ab98eg3096g4542g8260gb409a4802a04" version="1">Copper Frame / Red Lenses</content>
+    <content contentuid="h16add46fgf038g406fga5fag7cc97745b056" version="1">Copper Frame / Orange Lenses</content>
+    <content contentuid="h71462772g872dg4225gbf6cg0ea452861a7a" version="1">Copper Frame / Yellow Lenses</content>
+    <content contentuid="hcec30c5cg2415g4342gade4g446fda917fa5" version="1">Copper Frame / Green Lenses</content>
+    <content contentuid="ha6775fb3g6240g4391gbf1cgf578a9d1cc7a" version="1">Copper Frame / Light Blue Lenses</content>
+    <content contentuid="hfd5dba35g3499g4a88gbab6g4b8a651a0453" version="1">Copper Frame / Dark Blue Lenses</content>
+    <content contentuid="h149777a0gf10eg4e55g9e30g7800627311d1" version="1">Copper Frame / Purple Lenses</content>
+    <content contentuid="h563c5ca3g9bfag49fcg8d0cg0d6edb5444cb" version="1">Copper Frame / Pink Lenses</content>
+    <content contentuid="h40140077g0f69g4bf3gadecgfa7121a5f9ea" version="1">Copper Frame / Gold Lenses</content>
+    <content contentuid="ha3a54af6g747eg4163g9e43gcb5c01431772" version="1">Copper Frame / Silver Lenses</content>
+    <content contentuid="h74c75305g6b0ag4dfeg8c09ga93fae425abe" version="1">Copper Frame / Dual Blue/Red Lenses</content>
+    <content contentuid="h62608ad4g2d1dg486bga838g88f73d30839d" version="1">Copper Frame / Dual Pink/Yellow Lenses</content>
+    <content contentuid="hdc81e001ga622g479dga14cgb6d072f51394" version="1">Gold Frame / Clear Lenses</content>
+    <content contentuid="h9663254agca0eg48f0gb2a5g4d56506b8364" version="1">Gold Frame / Black Lenses</content>
+    <content contentuid="hbb3f1ac5gbc6ag43a0ga018gcbe3113ce079" version="1">Gold Frame / Amber Lenses</content>
+    <content contentuid="h5c73cc88g7784g4117gb6c4g953e74f3c6fa" version="1">Gold Frame / Red Lenses</content>
+    <content contentuid="he7ec9fc1g04a8g47d7g8543gb760a2f0b775" version="1">Gold Frame / Orange Lenses</content>
+    <content contentuid="hc7a2c9b1gb025g4dc6g8151g7f6617498c11" version="1">Gold Frame / Yellow Lenses</content>
+    <content contentuid="hf493eb48g1926g47f2ga655ga68ee5fa2c04" version="1">Gold Frame / Green Lenses</content>
+    <content contentuid="h12f6bca3gb084g4d71gb153g902c54788451" version="1">Gold Frame / Light Blue Lenses</content>
+    <content contentuid="h7e6b9594g0463g4736ga99fgbb0f4445a6f1" version="1">Gold Frame / Dark Blue Lenses</content>
+    <content contentuid="h209265a1g84f5g4331g86aag8d4a9978d85d" version="1">Gold Frame / Purple Lenses</content>
+    <content contentuid="h5760f797gc807g4826g8f27g124a7e793efc" version="1">Gold Frame / Pink Lenses</content>
+    <content contentuid="h0c0129c4g6ea6g405fga5d9g753835beb3ec" version="1">Gold Frame / Gold Lenses</content>
+    <content contentuid="h402dcfe7g12a5g4522g941dgdce5ad48e969" version="1">Gold Frame / Silver Lenses</content>
+    <content contentuid="hbf964407gf1b0g4485g9c69g6e7842128d53" version="1">Gold Frame / Dual Blue/Red Lenses</content>
+    <content contentuid="h109bd6f1gea84g4354gaae0g6e8a63b5d7b0" version="1">Gold Frame / Dual Pink/Yellow Lenses</content>
+    <content contentuid="h200223dbgb853g4de7ga606gc144a235ed79" version="1">Rosegold Frame / Clear Lenses</content>
+    <content contentuid="h87c4d858gbe8fg4ef0gba67ga782da06d1cb" version="1">Rosegold Frame / Black Lenses</content>
+    <content contentuid="h85121b0agefa5g4cdcg93f6g5a68165a3624" version="1">Rosegold Frame / Amber Lenses</content>
+    <content contentuid="h7d092adage68bg4421g9b57g61c4b08c17cf" version="1">Rosegold Frame / Red Lenses</content>
+    <content contentuid="hf442014ega2adg4153gad2ageb9791d161a9" version="1">Rosegold Frame / Orange Lenses</content>
+    <content contentuid="h465a99a1gfccdg4237g92d8g26bfa04abb24" version="1">Rosegold Frame / Yellow Lenses</content>
+    <content contentuid="h8be727dag90a9g4f5dg8458gc3cf58301720" version="1">Rosegold Frame / Green Lenses</content>
+    <content contentuid="h62e4ea1cg195eg4fc3g878cg193760ff9631" version="1">Rosegold Frame / Light Blue Lenses</content>
+    <content contentuid="h37cf96e9g9954g4edfg80c7g7507ba4e209e" version="1">Rosegold Frame / Dark Blue Lenses</content>
+    <content contentuid="hd7dcd186gd648g46e6gb765gc6454008d58d" version="1">Rosegold Frame / Purple Lenses</content>
+    <content contentuid="h87b90899g34a3g433bg97e7g3b864769a313" version="1">Rosegold Frame / Pink Lenses</content>
+    <content contentuid="h26b84dd1gef85g4eabg865eg098367b905f0" version="1">Rosegold Frame / Gold Lenses</content>
+    <content contentuid="h2ebc8971g28f2g4c7cg94d3ge9befa5916ff" version="1">Rosegold Frame / Silver Lenses</content>
+    <content contentuid="h182d85f3g99b5g4778gb75fg18ab5db34a8d" version="1">Rosegold Frame / Dual Blue/Red Lenses</content>
+    <content contentuid="h8adf4a2dg5080g4c69g92aagfc1f969378e6" version="1">Rosegold Frame / Dual Pink/Yellow Lenses</content>
+    <content contentuid="hc3fbf4cega692g465fg8a29gf19f51813260" version="1">Silver Frame / Clear Lenses</content>
+    <content contentuid="h96086791gf908g40f5gb770g07e6eab65458" version="1">Silver Frame / Black Lenses</content>
+    <content contentuid="h0f33ad0eg593ag47ecg9cffg351568a87a25" version="1">Silver Frame / Amber Lenses</content>
+    <content contentuid="he5958544gb6d7g49d0gbfcbg51cf13cda5a3" version="1">Silver Frame / Red Lenses</content>
+    <content contentuid="hbf7bae66g5380g4387g8811gef7e766e4d86" version="1">Silver Frame / Orange Lenses</content>
+    <content contentuid="ha1b36012g6014g4e6fg904cg33c3020b54c5" version="1">Silver Frame / Yellow Lenses</content>
+    <content contentuid="hb189c140ga91fg4ab3gba23gd35c5dc6fe24" version="1">Silver Frame / Green Lenses</content>
+    <content contentuid="hb847dc09gdfcfg4e50ga235g15d4bac2d0b1" version="1">Silver Frame / Light Blue Lenses</content>
+    <content contentuid="h2fdaac4bgcb31g4417gabe3ga278575f8712" version="1">Silver Frame / Dark Blue Lenses</content>
+    <content contentuid="h732a9dc4g0c3fg4d1cgb946gf2087292aebf" version="1">Silver Frame / Purple Lenses</content>
+    <content contentuid="he2cc69b4gd014g4dcbg8019g340cd98e8bfb" version="1">Silver Frame / Pink Lenses</content>
+    <content contentuid="h5d2994e5gbe6eg44a5g9cb6g2397c5c229e0" version="1">Silver Frame / Gold Lenses</content>
+    <content contentuid="h88776055g0724g4f4eg83d7gb8330b7aeae7" version="1">Silver Frame / Silver Lenses</content>
+    <content contentuid="h81bbb606gde95g4ba8ga268gca5e1185a061" version="1">Silver Frame / Dual Blue/Red Lenses</content>
+    <content contentuid="hc3096bb4g1addg49e8gafefgdb63bec37d53" version="1">Silver Frame / Dual Pink/Yellow Lenses</content>
+    <content contentuid="h11c205d7g308fg448dgb352g998d72947772" version="1">White Frame / Clear Lenses</content>
+    <content contentuid="hd07226c0g862cg4a0ega5c2g72f152e5c9ca" version="1">White Frame / Black Lenses</content>
+    <content contentuid="h9688ceddg4d15g48cfgb468ga0ee9f22dadf" version="1">White Frame / Amber Lenses</content>
+    <content contentuid="had9a0cd3g006bg45d0g8fa6g2b164a9385fa" version="1">White Frame / Red Lenses</content>
+    <content contentuid="h0183e1a9gc83eg46dbg88c3g97e0bafead62" version="1">White Frame / Orange Lenses</content>
+    <content contentuid="hea6322ecg32eeg4d96g8ce2g5099bd63d7be" version="1">White Frame / Yellow Lenses</content>
+    <content contentuid="hd003edf5g8cb6g4b03g9550g27b054269cf6" version="1">White Frame / Green Lenses</content>
+    <content contentuid="h069c7aa1g7e20g4e3bg8464ga4e229e2a01c" version="1">White Frame / Light Blue Lenses</content>
+    <content contentuid="ha05daee3gd40fg4762gb137g9d0013df1779" version="1">White Frame / Dark Blue Lenses</content>
+    <content contentuid="h58656aedg78c1g4ff8g9967g552188a03e6d" version="1">White Frame / Purple Lenses</content>
+    <content contentuid="hf566ae90gc7b7g427fg840cg392be0cff24e" version="1">White Frame / Pink Lenses</content>
+    <content contentuid="h6bd80bb9g17ebg472eg8123gd0cb5d577e02" version="1">White Frame / Gold Lenses</content>
+    <content contentuid="heb7620fag759eg4e98ga38fg2b10334bace1" version="1">White Frame / Silver Lenses</content>
+    <content contentuid="h9446b148g8a79g4908gb927gdc16e64d7da7" version="1">White Frame / Dual Blue/Red Lenses</content>
+    <content contentuid="h6af50fa3g973bg40acg9e72g7fda4b72f9dd" version="1">White Frame / Dual Pink/Yellow Lenses</content>
+<!-- GLASSES_VARIANT_NAMES_END -->
 </contentList>

@@ -12,11 +12,13 @@ This repo holds the **asset side** of the work (meshes, naming, icon mannequin r
 |------|------|
 | `*_CLT_Glasses_Round_BASE.GR2` / `.xml` | Single-lens BASE meshes (legacy / reference) |
 | `*_CLT_Glasses_Round_Dual_BASE.GR2` / `.xml` | Dual-lens source meshes (16 body prefixes) |
-| `Variants/` | **Generated** named Dual copies (90 colors × 16 bodies) + `material_assignments.csv` |
-| `tools/Generate-DualVariants.ps1` | Regenerates `Variants/` |
+| `Variants/` | Named Dual GR2/XML copies + CSV maps (`material_assignments.csv`, `visual_resource_guids.csv`) |
+| `Generated/Public/Glasses_…/` | Hardlinks of variant GR2s (paths VisualResources expect) |
+| `tools/Generate-DualVariants.ps1` | Regenerates `Variants/` mesh copies |
+| `tools/Generate-VisualResourcesAndCcav.ps1` | Clones VisualResources, binds materials, writes CCAV + loca |
 | `RootTemplates/` | **6** icon-mannequin root templates (not one per color) |
-| `CharacterCreation/` | CCAV + IconSettings (slot policy + mannequin wiring) |
-| `Content/[PAK]_Glasses/` | Existing visual/material resources |
+| `CharacterCreation/` | CCAV (BASE + all color variants) + IconSettings |
+| `Content/[PAK]_Glasses/` | Visual + material resources (incl. 1,440 color VisualResources) |
 | `Assets/` | Materials / textures / shaders |
 | `Localization/English/loca.xml` | Minimal loca (expand in Toolkit) |
 
@@ -172,40 +174,51 @@ Original `*_Dual_BASE` files in the repo root are left untouched.
 
 ---
 
+## VisualResources + CCAV (already generated)
+
+Do **not** hand-import 1,440 models in Toolkit. This repo already has:
+
+1. **1,440 VisualResource `.lsf` files** in `Content/[PAK]_Glasses/` — unique GUID each, cloned from Dual BASE visuals
+2. **Materials bound** on each visual from the asset name:
+   - `FrameRound` / `GlassLensL` / `GlassLensR` / `GlassNosePad` (nose always Clear; `LDBR`/`LDPY` split L/R)
+3. **GR2s hardlinked** into `Generated/Public/Glasses_8428b964-a2e4-0317-9ad0-23c23d6f4538/`
+4. **CCAV rows** for every variant × race × body type/shape (`Tail` / `Horns` policy; HUM shared to Elf/Half-Elf/Drow/Tiefling)
+5. **90 loca display names** (e.g. `Black Frame / Clear Lenses`)
+6. Maps: `Variants/material_assignments.csv`, `Variants/visual_resource_guids.csv`
+
+Regenerate with:
+
+```powershell
+.\tools\Generate-DualVariants.ps1 -RepoRoot (Get-Location).Path
+.\tools\Generate-VisualResourcesAndCcav.ps1 -RepoRoot (Get-Location).Path
+```
+
+(Re-running the visual script creates **new** GUIDs — only do that if intentionally regenerating.)
+
+---
+
 ## Toolkit TODO (partner checklist)
 
-Work that **must** be done in BG3 Toolkit / modding tools:
+Still needed in Toolkit / in-game:
 
-1. **Import** Dual GR2s from `Variants/` (batch import as needed).
-2. **Create VisualResources** for each variant; bind materials per `material_assignments.csv`:
-   - `FrameRound` → `GlassesRound_Frame_*`
-   - `GlassLensL` / `GlassLensR` → `GlassesRound_Glass_*` (incl. Gold/Silver glass mats)
-   - `GlassNosePad` → `GlassesRound_Glass_Clear`
-3. **Expand CharacterCreationAppearanceVisuals** for every color × race × body type/shape:
-   - Keep slot policy: **Tail** (non-Dragonborn), **Horns** (Dragonborn)
-   - Reuse `HUM_*` visuals for Elf / Half-Elf / Drow / Tiefling
-4. **Unlock CC UI slots** if Tail/Horns don’t appear on intended races (`Races.lsx` or equivalent).
-5. **Localization** — display names per frame/lens combo.
-6. **Bake CC icons** using the 6 mannequin root templates / IconSettings.
-7. **Cook / package / test** in-game:
-   - HUM M / F / MS / FS
-   - DGB M / F
-   - Shared races on HUM meshes
-8. Optionally retire or keep old BASE Dual placeholders once colored variants are live.
+1. **Open the mod in Toolkit** and confirm VisualResources + CCAV load (no manual import of 1,440 meshes).
+2. **Unlock CC UI slots** if Tail/Horns don’t appear on intended races (`Races.lsx` or equivalent).
+3. **Bake CC icons** using the 6 mannequin root templates / IconSettings.
+4. **Cook / package / test** in-game (HUM M/F/MS/FS, DGB M/F, shared races on HUM).
+5. Optionally hide/retire old single-lens BASE CCAV entries if colored Dual variants replace them.
 
-### Explicitly not finished on the asset machine
+### Explicitly not finished here
 
-- Mass VisualBank generation for all 1,440 colors
-- Full CCAV explosion for every color
 - Icon atlas baking
-- In-game testing (no Toolkit on the asset-authoring machine)
+- Race slot unlock verification
+- In-game testing
 
 ---
 
 ## Partner handoff summary
 
-1. Read this README.
-2. Pull `Variants/` + CSV + updated `CharacterCreation/` + `RootTemplates/`.
-3. Import meshes → bind materials from CSV → register CCAV with **Tail** / **Horns** → loca + icons → test.
+1. `git pull` and read this README.
+2. Open in Toolkit — visuals, materials, CCAV, and loca names are already in the repo.
+3. Unlock Tail/Horns UI if needed → bake icons → cook → test.
 
-Colors scale with **VisualResources + CCAV**. Icons use the **6** root templates. Slots are **Tail** for everyone except Dragonborn (**Horns**).
+Colors are already on **VisualResources + CCAV**. Icons use the **6** root templates. Slots are **Tail** for everyone except Dragonborn (**Horns**).
