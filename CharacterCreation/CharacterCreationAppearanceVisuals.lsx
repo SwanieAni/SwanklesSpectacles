@@ -9,7 +9,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h9980108dg52aegcbd4g0ee4gc773402b0876" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="69c874bf-1235-4feb-a370-62d41d766684"/>
                     <attribute id="VisualResource" type="guid" value="6958acef-0316-44e4-877e-e2924a834eb3"/>
                 </node>
@@ -18,7 +18,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hff5f292bg2d8ag909dgee5ag144cc44b7b82" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="877d8414-9695-4405-9e11-50671838f564"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
@@ -27,7 +27,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hf5adcc7ag3121gfb2dga5f8g3e5b734b14ba" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="7154e6d0-9e16-439d-9de2-28483fd630bb"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
@@ -36,7 +36,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hed61919fg5404gb831ga3afg6472edcf1839" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="db45d1bb-b041-4121-ad3f-420c7acc5898"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
@@ -45,7 +45,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h6e615219g02f4g3b56g89d8g9e6aa8588fa0" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="d4c6b6e9-4ba1-4317-a101-7bf4d04dad04"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
@@ -54,7 +54,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hb0aa61begdcf8ge331g6de5g1263db585cd0" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="423ef18d-9458-44b2-85b7-f4d5b48d2ec9"/>
                     <attribute id="VisualResource" type="guid" value="e1db09c6-5b5b-4161-bdfe-e1035df4cf95"/>
                 </node>
@@ -63,7 +63,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hd8afcdeeg6269g4453g2047gbc2862dc2cff" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="42e880f0-c053-4eeb-8f81-1e52434f7e96"/>
                     <attribute id="VisualResource" type="guid" value="f21721bc-0fbc-4828-a219-ec153e52efb1"/>
                 </node>
@@ -72,7 +72,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h019fc137g4738g5c9dg2c67g293df66028a9" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="b0142846-ebfe-447c-9e05-1e06570dac41"/>
                     <attribute id="VisualResource" type="guid" value="b0c6b6b2-d2d8-40e1-b2a8-21f348b0b00f"/>
                 </node>
@@ -81,7 +81,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h04abe0e2g3561g937ag37d3gd0b939f3f04f" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="bbc95f09-51a0-4c22-9565-2b10ec83687f"/>
                     <attribute id="VisualResource" type="guid" value="c4887914-bbe3-4e77-9b70-e364f8f3415c"/>
                 </node>
@@ -90,7 +90,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h65b7b4e4gd0dcg2166g36afga2d48c8e5878" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="8851b37a-25cb-4978-8cc9-b5dc9dff3567"/>
                     <attribute id="VisualResource" type="guid" value="5c90a9b4-4e8a-4319-99c0-dfe5e5436ba5"/>
                 </node>
@@ -99,7 +99,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="he0ed28fdg3de3gc267ga15dg7aeb0b3f70f0" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="99f0cb02-56fe-4197-bdda-df3b866aca6f"/>
                     <attribute id="VisualResource" type="guid" value="7be91f3c-7986-4a99-bcba-5e33ebdbe43b"/>
                 </node>
@@ -108,7 +108,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="ha596a462g54e1g261bg212eg0f6259fa347e" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="8bcf7819-4ae5-40b8-b53b-1f28a721aa91"/>
                     <attribute id="VisualResource" type="guid" value="89642e0a-3b44-432c-96fb-1024d582ec66"/>
                 </node>
@@ -117,7 +117,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h279a0a76gb904gdd8bg75bfgb36509f63802" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0ab2874d-cfdc-405e-8a97-d37bfbb23c52"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="3b4ee2a6-ad89-4ace-99ec-995089c8dbe6"/>
                     <attribute id="VisualResource" type="guid" value="d89f29db-6832-4cbd-b4ec-3e9c9cfbb3b4"/>
                 </node>
@@ -126,7 +126,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h975fede5g7b8ag4fcage5e8g2b83873474aa" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0ab2874d-cfdc-405e-8a97-d37bfbb23c52"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="8e179c10-ebfd-43e5-aa93-28bca131b794"/>
                     <attribute id="VisualResource" type="guid" value="a1fc808e-0811-444f-b373-446739234d62"/>
                 </node>
@@ -135,7 +135,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hf844c7c3gbf1bgd553g8670gc68ef58e8ab2" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="9c61a74a-20df-4119-89c5-d996956b6c66"/>
-                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
                     <attribute id="UUID" type="guid" value="86f445ea-4255-4186-81a8-7dbf4e5d1092"/>
                     <attribute id="VisualResource" type="guid" value="8e7f4eab-36bc-4e30-9e92-6bfb7957bd87"/>
                 </node>
@@ -144,7 +144,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h65a32715ga8d0gab98g99bfg842dcd25bf87" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="9c61a74a-20df-4119-89c5-d996956b6c66"/>
-                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
                     <attribute id="UUID" type="guid" value="f95ff1fb-f323-4959-9369-42cda6e5455c"/>
                     <attribute id="VisualResource" type="guid" value="41c181bd-cdbc-4661-a05e-5d0e76f14e10"/>
                 </node>
@@ -153,7 +153,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="ha40e1897g5cb2g7d5dg1b79g6328b8e33d58" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="a6c25e48-4d2d-467a-977b-d23f448af3d1"/>
                     <attribute id="VisualResource" type="guid" value="2aed7488-a670-41ec-853a-e4166574eb16"/>
                 </node>
@@ -162,7 +162,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h625cb730gc9f9g017bg2b5ag35ca11ea9864" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="471eaa4d-ae17-4618-ad0b-bb7b74de9641"/>
                     <attribute id="VisualResource" type="guid" value="2aed7488-a670-41ec-853a-e4166574eb16"/>
                 </node>
@@ -171,7 +171,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="ha6826ed5g3d39g18b2g7f48gfb5a1963660a" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="d248ce68-487f-4641-8f5a-1f47a9c01b2f"/>
                     <attribute id="VisualResource" type="guid" value="2aed7488-a670-41ec-853a-e4166574eb16"/>
                 </node>
@@ -180,7 +180,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h26fdc97fg9d14g8dc0g6561gfcd6fd9bf8c4" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="228d204f-316e-497e-a73e-aeebc3e1027a"/>
                     <attribute id="VisualResource" type="guid" value="2aed7488-a670-41ec-853a-e4166574eb16"/>
                 </node>
@@ -189,7 +189,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hade6e88agd248ge763g3291g5454e5c05b47" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="b108a8da-fb93-49b4-9b1b-d14539fbae3c"/>
                     <attribute id="VisualResource" type="guid" value="2aed7488-a670-41ec-853a-e4166574eb16"/>
                 </node>
@@ -198,7 +198,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h12bbf309g9d19gde46ga00fg7ef152ee4f70" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="058119b8-6afe-47d0-afbd-4f14a53b21f5"/>
                     <attribute id="VisualResource" type="guid" value="ac417a15-f712-47c4-bde9-f02099e6114d"/>
                 </node>
@@ -207,7 +207,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h52e47545gc0d9gb258g8b25g2314352ad6c8" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="52c3e7a9-8529-40ec-b559-5dc97d210f46"/>
                     <attribute id="VisualResource" type="guid" value="917015cd-7daf-4d57-8478-341308909afd"/>
                 </node>
@@ -216,7 +216,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hd1b2ba56gf19dg137egc242gd4db625074c2" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="cc6dd59f-a502-4260-8a7c-cab7a879432e"/>
                     <attribute id="VisualResource" type="guid" value="917015cd-7daf-4d57-8478-341308909afd"/>
                 </node>
@@ -225,7 +225,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h0e9eb844g3fe7gc1d2gc43egf48aa17a72a0" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="0c744f10-4473-4b18-8ba0-217c74e0832a"/>
                     <attribute id="VisualResource" type="guid" value="917015cd-7daf-4d57-8478-341308909afd"/>
                 </node>
@@ -234,7 +234,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h0c080692gdd98ge1fegd7e6g230a6109a1c7" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="be8b5c9f-6922-45ff-88f6-f9b92f80f8a9"/>
                     <attribute id="VisualResource" type="guid" value="917015cd-7daf-4d57-8478-341308909afd"/>
                 </node>
@@ -243,7 +243,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h73ba266bga9cfgcdacga6c8gce90fd1afbde" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="d907a878-5cea-4495-9a50-2a4985e85177"/>
                     <attribute id="VisualResource" type="guid" value="917015cd-7daf-4d57-8478-341308909afd"/>
                 </node>
@@ -252,7 +252,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hcdb617d5g730fgb8d6gda94gb343b866234b" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="4cd4476a-cd2a-481e-85aa-bb79955895ea"/>
                     <attribute id="VisualResource" type="guid" value="6a92f3b5-d18c-423e-9d78-b16a9d30cc87"/>
                 </node>
@@ -261,7 +261,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h80227f90gee7agca2ag42a4g26597bf9ec91" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="e0d94183-aad4-426b-a061-cd94b5504dfc"/>
                     <attribute id="VisualResource" type="guid" value="577cb80f-e0ca-43dd-b89f-a00a17047f82"/>
                 </node>
@@ -270,7 +270,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h00752a22g7520gcff8gfd44g2acf99ca97ce" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0ab2874d-cfdc-405e-8a97-d37bfbb23c52"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="469c4ec5-0275-4d01-bf78-a98ed2293669"/>
                     <attribute id="VisualResource" type="guid" value="7e82208e-30d5-4b26-8dea-0938852afe47"/>
                 </node>
@@ -279,7 +279,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h41fe2235gfdc9g8c38g0539gfab1deb1d1f4" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="e390e900-ec1f-4dd1-afcb-3210f93ba3bd"/>
                     <attribute id="VisualResource" type="guid" value="378be4d4-149d-4360-b671-3cae134f218c"/>
                 </node>
@@ -288,7 +288,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h7c11a661g335ag80d8g9539ga52fda53a47a" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="086bd546-2961-4a0e-8293-083d13e83a87"/>
                     <attribute id="VisualResource" type="guid" value="4c1b2358-8ab3-46b2-8c66-997acf11944a"/>
                 </node>
@@ -297,7 +297,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h65d39727gfe03gc0f0gaf7eg48076aa58f09" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="0d5f2817-d37b-450a-a224-54e07e3b69e6"/>
                     <attribute id="VisualResource" type="guid" value="f6c33cd6-d443-4da7-9371-1f46485cff84"/>
                 </node>
@@ -306,7 +306,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h6ae78b9fg2145geb82g30faga646d0e98223" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="b7c803a5-104a-49cd-ae98-5bf10ad7235d"/>
                     <attribute id="VisualResource" type="guid" value="4825e7e5-197e-4212-88a4-8ac4ec8c9b67"/>
                 </node>
@@ -315,7 +315,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h7a972fd3g3074ge6b4g09bbgacba9c716804" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="9c61a74a-20df-4119-89c5-d996956b6c66"/>
-                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
                     <attribute id="UUID" type="guid" value="dd272203-3d59-4af3-a12d-fd0294e0db1a"/>
                     <attribute id="VisualResource" type="guid" value="8d398fd4-3c0d-4c09-9e5a-743ca569e3db"/>
                 </node>
@@ -324,7 +324,7 @@
                     <attribute id="BodyType" type="uint8" value="1"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="haa29c930g3874g0b52g3509g4688001d6a8d" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="22d7d606-2282-454b-b14e-4dbff06bd010"/>
                     <attribute id="VisualResource" type="guid" value="181b47ca-59ed-40f8-9db7-6a76def1eb43"/>
                 </node>
@@ -333,7 +333,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h8f8074a5g11a8g9724g207agdde29bc390d2" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="9efb0a02-9b01-47fe-bbd0-b9115907d720"/>
                     <attribute id="VisualResource" type="guid" value="aec6c4ee-f089-4ea1-b209-50346de0e9b5"/>
                 </node>
@@ -342,7 +342,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h5800cc7bgd637gae60g1ac5g67fd1d7ed57a" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0ab2874d-cfdc-405e-8a97-d37bfbb23c52"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="4ee2b26d-cfda-4e76-9515-e1b91cd3884e"/>
                     <attribute id="VisualResource" type="guid" value="29f72942-c5a8-458c-b244-45264d338188"/>
                 </node>
@@ -351,7 +351,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hb7962266g510dg8b48gf828g7c281fc06a0a" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="f3bfbb04-bee4-40f3-87d2-8e0376d43ba6"/>
                     <attribute id="VisualResource" type="guid" value="65cd6634-aef9-43a0-8346-78ec2215b259"/>
                 </node>
@@ -360,7 +360,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h67fdef02g6c20g61fageef7g42930e1b67fb" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="78cd3bcc-1c43-4a2a-aa80-c34322c16a04"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="6d6c6be1-cb1f-4f6e-a0d4-bc161b21c7c1"/>
                     <attribute id="VisualResource" type="guid" value="100787d9-0505-4428-8ada-c584006ab524"/>
                 </node>
@@ -369,7 +369,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h8cab224fgdf9bg7407ga132g69eb1b720703" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="bdf9b779-002c-4077-b377-8ea7c1faa795"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="2b41b02f-73e1-432a-a743-b47b11834a5c"/>
                     <attribute id="VisualResource" type="guid" value="bc52b63d-4986-4a5e-9bd7-dfd7a7f2b1db"/>
                 </node>
@@ -378,7 +378,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hf3f52630ge662g39efg5810g4d124d36f74e" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="5c39a726-71c8-4748-ba8d-f768b3c11a91"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="e7cfb850-9f57-4acd-a4ba-d4c8b953f571"/>
                     <attribute id="VisualResource" type="guid" value="c2c01e47-0dee-4fdd-a3b4-d68f3247a95c"/>
                 </node>
@@ -387,7 +387,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="hf6c6766fg3435g0f6eg7ff6gd70b70f72b7f" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="9c61a74a-20df-4119-89c5-d996956b6c66"/>
-                    <attribute id="SlotName" type="FixedString" value="Tail"/>
+                    <attribute id="SlotName" type="FixedString" value="Horns"/>
                     <attribute id="UUID" type="guid" value="8695f8bc-a257-4731-948e-74ea8f46a101"/>
                     <attribute id="VisualResource" type="guid" value="bddd5640-1421-4ef9-ba85-b80c7f72953c"/>
                 </node>
@@ -396,7 +396,7 @@
                     <attribute id="BodyType" type="uint8" value="0"/>
                     <attribute id="DisplayName" type="TranslatedString" handle="h166dd39dg7e6ag5af5gd6d3gb389bc313a10" version="1"/>
                     <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
-                    <attribute id="SlotName" type="FixedString" value="Hair"/>
+                    <attribute id="SlotName" type="FixedString" value="Tail"/>
                     <attribute id="UUID" type="guid" value="ae0b3c9b-50a0-4cf5-817f-d818bc2de24b"/>
                     <attribute id="VisualResource" type="guid" value="f4eaab77-126e-49b9-9955-81c35cc97ef1"/>
                 </node>
