@@ -25,8 +25,8 @@ param(
   [string]$SourceRepo,
 
   [string]$Bg3Data = 'C:\Program Files (x86)\Steam\steamapps\common\Baldurs Gate 3\Data',
-  [string]$ModFolder = 'Glasses_8428b964-a2e4-0317-9ad0-23c23d6f4538',
-  [string]$DesktopModPath = 'C:\Users\micha\OneDrive\Desktop\Glasses Mod\Glasses_8428b964-a2e4-0317-9ad0-23c23d6f4538',
+  [string]$ModFolder = 'Glasses_6eb0109c-d84a-02a7-a3e2-c5d739822142',
+  [string]$DesktopModPath = 'C:\Users\micha\OneDrive\Desktop\Glasses Mod\Glasses_6eb0109c-d84a-02a7-a3e2-c5d739822142',
 
   [switch]$Execute,
   [switch]$CleanJunk,
@@ -216,10 +216,10 @@ else {
   Write-Host 'SKIP missing repo Content\[PAK]_Glasses' -ForegroundColor Yellow
 }
 
-$srcPakGen = Join-Path $SourceRepo 'Content\[PAK]_Generated_8428b964-a2e4-0317-9ad0-23c23d6f4538'
+$srcPakGen = Join-Path $SourceRepo 'Content\[PAK]_Generated_6eb0109c-d84a-02a7-a3e2-c5d739822142'
 if (Test-Path -LiteralPath $srcPakGen) {
   Write-Host 'Content\[PAK]_Generated_* -> Public\Content\[PAK]_Generated_*'
-  Copy-Tree $srcPakGen (Join-Path $publicDst 'Content\[PAK]_Generated_8428b964-a2e4-0317-9ad0-23c23d6f4538')
+  Copy-Tree $srcPakGen (Join-Path $publicDst 'Content\[PAK]_Generated_6eb0109c-d84a-02a7-a3e2-c5d739822142')
 }
 
 if (-not $SkipAssets) {

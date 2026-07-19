@@ -24,8 +24,8 @@
 [CmdletBinding()]
 param(
   [string]$Bg3Data = 'C:\Program Files (x86)\Steam\steamapps\common\Baldurs Gate 3\Data',
-  [string]$ModFolder = 'Glasses_8428b964-a2e4-0317-9ad0-23c23d6f4538',
-  [string]$DesktopModPath = 'C:\Users\micha\OneDrive\Desktop\Glasses Mod\Glasses_8428b964-a2e4-0317-9ad0-23c23d6f4538',
+  [string]$ModFolder = 'Glasses_6eb0109c-d84a-02a7-a3e2-c5d739822142',
+  [string]$DesktopModPath = 'C:\Users\micha\OneDrive\Desktop\Glasses Mod\Glasses_6eb0109c-d84a-02a7-a3e2-c5d739822142',
   [string]$SourceRepo = '',
   [string]$OutFile = ''
 )
@@ -426,6 +426,81 @@ if ($SourceRepo -and (Test-Dir $SourceRepo)) {
 }
 else {
   Add-Finding INFO 'SourceRepo' 'Not provided / missing - re-run with -SourceRepo path to compare expected file counts'
+}
+
+if ($SourceRepo -and (Test-Dir $SourceRepo)) {
+  Write-Report ''
+  Write-Report '==== Orphan-file detection (Toolkit bucket vs. git repo) ===='
+  Write-Report 'Flags files sitting in a Toolkit Data bucket whose exact relative path has no match anywhere in the current git repo - a strong signal of stale content left over from a prior mod iteration (old UUID, old branch, cross-mod contamination, etc).'
+
+  $gitCmd = Get-Command git -ErrorAction SilentlyContinue
+  if (-not $gitCmd) {
+    Add-Finding INFO 'Orphans' 'git.exe not found on PATH - skipping orphan-file comparison'
+  }
+  elseif (-not (Test-Dir (Join-Path $SourceRepo '.git'))) {
+    Add-Finding INFO 'Orphans' ("SourceRepo {0} is not a git checkout (.git missing) - skipping orphan-file comparison" -f $SourceRepo)
+  }
+  else {
+    $repoFilesRaw = & git -C $SourceRepo ls-tree -r --name-only HEAD 2>$null
+    if ($LASTEXITCODE -ne 0 -or -not $repoFilesRaw) {
+      Add-Finding WARN 'Orphans' 'git ls-tree failed - skipping orphan-file comparison'
+    }
+    else {
+      $repoFileSet = New-Object System.Collections.Generic.HashSet[string] ([StringComparer]::OrdinalIgnoreCase)
+      foreach ($rf in $repoFilesRaw) {
+        [void]$repoFileSet.Add(($rf -replace '/', '\'))
+      }
+
+      # Files the Toolkit itself owns (never come from the repo) - not orphans even though absent from repoFileSet.
+      $toolkitOwned = New-Object System.Collections.Generic.HashSet[string] ([StringComparer]::OrdinalIgnoreCase)
+      [void]$toolkitOwned.Add('meta.lsx')
+      [void]$toolkitOwned.Add('thumbnail.png')
+
+      # Already reported clearly by Find-Junk - skip here to avoid duplicate/confusing noise.
+      $junkNamesLower = @('tools', 'variants', '.git', 'readme.md', '_quarantine_generated_visuals',
+        '_quarantine_visuals', '_quarantine', 'generated_off', '.gitignore', '.gitattributes',
+        'license', 'license.md')
+
+      function Find-OrphanFiles {
+        param([string]$BucketRoot, [string]$BucketLabel)
+        if (-not (Test-Dir $BucketRoot)) { return }
+        $files = @(Get-ChildItem -LiteralPath $BucketRoot -Recurse -File -Force -ErrorAction SilentlyContinue)
+        $orphanCount = 0
+        $examples = @()
+        foreach ($f in $files) {
+          $rel = $f.FullName.Substring($BucketRoot.Length).TrimStart('\', '/')
+          if ($toolkitOwned.Contains($f.Name)) { continue }
+          $topSegment = ($rel -split '\\')[0].ToLowerInvariant()
+          if ($junkNamesLower -contains $topSegment) { continue }
+          if ($f.Extension -in @('.ps1', '.py', '.md', '.csv')) { continue }
+          if (-not $repoFileSet.Contains($rel)) {
+            $orphanCount++
+            if ($examples.Count -lt 10) { $examples += $rel }
+          }
+        }
+        if ($orphanCount -gt 0) {
+          Add-Finding WARN 'Orphans' ("{0}: {1} file(s) with no matching path in the current git repo (stale/leftover content)" -f $BucketLabel, $orphanCount)
+          foreach ($ex in $examples) {
+            Write-Report ("    orphan: {0}" -f $ex)
+          }
+          if ($orphanCount -gt $examples.Count) {
+            Write-Report ("    ... and {0} more" -f ($orphanCount - $examples.Count))
+          }
+        }
+        else {
+          Add-Finding OK 'Orphans' ("{0}: 0 orphan files - every file matches the current repo" -f $BucketLabel)
+        }
+      }
+
+      Find-OrphanFiles -BucketRoot $paths['Public'] -BucketLabel 'Public'
+      Find-OrphanFiles -BucketRoot $paths['GeneratedPublic'] -BucketLabel 'GeneratedPublic'
+      $modsLoca = Join-Path $paths['Mods'] 'Localization'
+      Find-OrphanFiles -BucketRoot $modsLoca -BucketLabel 'Mods\Localization'
+    }
+  }
+}
+else {
+  Add-Finding INFO 'Orphans' 'Skipping orphan-file detection - requires -SourceRepo pointed at a git checkout'
 }
 
 $cfgCandidates = @(

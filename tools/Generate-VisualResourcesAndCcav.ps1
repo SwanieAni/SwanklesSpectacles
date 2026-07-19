@@ -60,7 +60,7 @@ function New-Handle {
 
 $pakDir = Join-Path $RepoRoot "Content\[PAK]_Glasses"
 $variantsDir = Join-Path $RepoRoot "Variants"
-$genDir = Join-Path $RepoRoot "Generated\Public\Glasses_8428b964-a2e4-0317-9ad0-23c23d6f4538"
+$genDir = Join-Path $RepoRoot "Generated\Public\Glasses_6eb0109c-d84a-02a7-a3e2-c5d739822142"
 $ccavPath = Join-Path $RepoRoot "CharacterCreation\CharacterCreationAppearanceVisuals.lsx"
 $locaPath = Join-Path $RepoRoot "Localization\English\loca.xml"
 

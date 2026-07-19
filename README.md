@@ -226,7 +226,7 @@ Do **not** hand-import 1,440 models in Toolkit. This repo already has:
 1. **1,440 VisualResource `.lsf` files** in `Content/[PAK]_Glasses/` — unique GUID each, cloned from Dual BASE visuals
 2. **Materials bound** on each visual from the asset name:
    - `FrameRound` / `GlassLensL` / `GlassLensR` / `GlassNosePad` (nose always Clear; `LDBR`/`LDPY` split L/R)
-3. **GR2s hardlinked** into `Generated/Public/Glasses_8428b964-a2e4-0317-9ad0-23c23d6f4538/`
+3. **GR2s hardlinked** into `Generated/Public/Glasses_6eb0109c-d84a-02a7-a3e2-c5d739822142/`
 4. **CCAV rows** for every variant × race × body type/shape (`Tail` / `Horns` policy; HUM shared to Elf/Half-Elf/Drow/Tiefling)
 5. **90 loca display names** (e.g. `Black Frame / Clear Lenses`)
 6. Maps: `Variants/material_assignments.csv`, `Variants/visual_resource_guids.csv`

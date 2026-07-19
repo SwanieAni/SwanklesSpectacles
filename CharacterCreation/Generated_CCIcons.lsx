@@ -7694,7 +7694,7 @@
                     <attribute id="Width" type="int32" value="150"/>
                 </node>
                 <node id="TextureAtlasPath">
-                    <attribute id="Path" type="string" value="Assets/Textures/Icons/Generated_8428b964-a2e4-0317-9ad0-23c23d6f4538_CCIcons.dds"/>
+                    <attribute id="Path" type="string" value="Assets/Textures/Icons/Generated_6eb0109c-d84a-02a7-a3e2-c5d739822142_CCIcons.dds"/>
                     <attribute id="UUID" type="FixedString" value="6b355897-6122-2382-c329-948e404f0233"/>
                 </node>
                 <node id="TextureAtlasTextureSize">
