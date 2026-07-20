@@ -32,7 +32,14 @@ param(
   [switch]$CleanJunk,
   [switch]$AlsoSyncDesktop,
   [switch]$SkipGenerated,
-  [switch]$SkipAssets
+  [switch]$SkipAssets,
+
+  # Bisection flags - used to isolate which category of mod content triggers a Toolkit crash.
+  [switch]$SkipRootMeshes,
+  [switch]$SkipCharacterCreation,
+  [switch]$SkipRootTemplates,
+  [switch]$SkipContent,
+  [switch]$WipePublicFirst
 )
 
 $ErrorActionPreference = 'Stop'
@@ -175,51 +182,82 @@ if ($CleanJunk) {
 
 Write-Host ''
 Write-Host ("=== 1) Data\Public\{0}  (resources / CC / Content / Assets) ===" -f $ModFolder) -ForegroundColor Cyan
+
+if ($WipePublicFirst -and (Test-Path -LiteralPath $publicDst)) {
+  if ($script:DoWrite) {
+    Remove-Item -LiteralPath $publicDst -Recurse -Force
+    Write-Host ("  [wiped] {0}" -f $publicDst) -ForegroundColor Yellow
+  }
+  else {
+    Write-Host ("  [would-wipe] {0}" -f $publicDst) -ForegroundColor Yellow
+  }
+}
+
 Ensure-Dir $publicDst
 
-$rootFiles = @(Get-ChildItem -LiteralPath $SourceRepo -File -Force -ErrorAction SilentlyContinue | Where-Object {
-    ($_.Extension -in @('.GR2', '.gr2', '.xml', '.dds')) -and
-    (
-      $_.Name -match 'CLT_Glasses_Round' -or
-      $_.Name -like 'GlassesRound_*'
-    )
-  })
-Write-Host ("Root mesh/texture files to Public: {0}" -f $rootFiles.Count)
-foreach ($f in $rootFiles) {
-  Copy-FileTo $f.FullName $publicDst
-}
-
-$srcCc = Join-Path $SourceRepo 'CharacterCreation'
-if (Test-Path -LiteralPath $srcCc) {
-  Write-Host 'CharacterCreation -> Public\CharacterCreation'
-  Copy-Tree $srcCc (Join-Path $publicDst 'CharacterCreation')
+if (-not $SkipRootMeshes) {
+  $rootFiles = @(Get-ChildItem -LiteralPath $SourceRepo -File -Force -ErrorAction SilentlyContinue | Where-Object {
+      ($_.Extension -in @('.GR2', '.gr2', '.xml', '.dds')) -and
+      (
+        $_.Name -match 'CLT_Glasses_Round' -or
+        $_.Name -like 'GlassesRound_*'
+      )
+    })
+  Write-Host ("Root mesh/texture files to Public: {0}" -f $rootFiles.Count)
+  foreach ($f in $rootFiles) {
+    Copy-FileTo $f.FullName $publicDst
+  }
 }
 else {
-  Write-Host 'SKIP missing repo CharacterCreation' -ForegroundColor Yellow
+  Write-Host 'SKIP root meshes/textures (-SkipRootMeshes)' -ForegroundColor DarkGray
 }
 
-$srcRt = Join-Path $SourceRepo 'RootTemplates'
-if (Test-Path -LiteralPath $srcRt) {
-  Write-Host 'RootTemplates -> Public\RootTemplates'
-  Copy-Tree $srcRt (Join-Path $publicDst 'RootTemplates')
+if (-not $SkipCharacterCreation) {
+  $srcCc = Join-Path $SourceRepo 'CharacterCreation'
+  if (Test-Path -LiteralPath $srcCc) {
+    Write-Host 'CharacterCreation -> Public\CharacterCreation'
+    Copy-Tree $srcCc (Join-Path $publicDst 'CharacterCreation')
+  }
+  else {
+    Write-Host 'SKIP missing repo CharacterCreation' -ForegroundColor Yellow
+  }
 }
 else {
-  Write-Host 'SKIP missing repo RootTemplates' -ForegroundColor Yellow
+  Write-Host 'SKIP CharacterCreation (-SkipCharacterCreation)' -ForegroundColor DarkGray
 }
 
-$srcPak = Join-Path $SourceRepo 'Content\[PAK]_Glasses'
-if (Test-Path -LiteralPath $srcPak) {
-  Write-Host 'Content\[PAK]_Glasses -> Public\Content\[PAK]_Glasses'
-  Copy-Tree $srcPak (Join-Path $publicDst 'Content\[PAK]_Glasses')
+if (-not $SkipRootTemplates) {
+  $srcRt = Join-Path $SourceRepo 'RootTemplates'
+  if (Test-Path -LiteralPath $srcRt) {
+    Write-Host 'RootTemplates -> Public\RootTemplates'
+    Copy-Tree $srcRt (Join-Path $publicDst 'RootTemplates')
+  }
+  else {
+    Write-Host 'SKIP missing repo RootTemplates' -ForegroundColor Yellow
+  }
 }
 else {
-  Write-Host 'SKIP missing repo Content\[PAK]_Glasses' -ForegroundColor Yellow
+  Write-Host 'SKIP RootTemplates (-SkipRootTemplates)' -ForegroundColor DarkGray
 }
 
-$srcPakGen = Join-Path $SourceRepo 'Content\[PAK]_Generated_6eb0109c-d84a-02a7-a3e2-c5d739822142'
-if (Test-Path -LiteralPath $srcPakGen) {
-  Write-Host 'Content\[PAK]_Generated_* -> Public\Content\[PAK]_Generated_*'
-  Copy-Tree $srcPakGen (Join-Path $publicDst 'Content\[PAK]_Generated_6eb0109c-d84a-02a7-a3e2-c5d739822142')
+if (-not $SkipContent) {
+  $srcPak = Join-Path $SourceRepo 'Content\[PAK]_Glasses'
+  if (Test-Path -LiteralPath $srcPak) {
+    Write-Host 'Content\[PAK]_Glasses -> Public\Content\[PAK]_Glasses'
+    Copy-Tree $srcPak (Join-Path $publicDst 'Content\[PAK]_Glasses')
+  }
+  else {
+    Write-Host 'SKIP missing repo Content\[PAK]_Glasses' -ForegroundColor Yellow
+  }
+
+  $srcPakGen = Join-Path $SourceRepo 'Content\[PAK]_Generated_6eb0109c-d84a-02a7-a3e2-c5d739822142'
+  if (Test-Path -LiteralPath $srcPakGen) {
+    Write-Host 'Content\[PAK]_Generated_* -> Public\Content\[PAK]_Generated_*'
+    Copy-Tree $srcPakGen (Join-Path $publicDst 'Content\[PAK]_Generated_6eb0109c-d84a-02a7-a3e2-c5d739822142')
+  }
+}
+else {
+  Write-Host 'SKIP Content\[PAK]_Glasses and [PAK]_Generated_* (-SkipContent)' -ForegroundColor DarkGray
 }
 
 if (-not $SkipAssets) {

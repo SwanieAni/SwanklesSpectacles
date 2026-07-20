@@ -462,7 +462,7 @@ if ($SourceRepo -and (Test-Dir $SourceRepo)) {
         'license', 'license.md')
 
       function Find-OrphanFiles {
-        param([string]$BucketRoot, [string]$BucketLabel)
+        param([string]$BucketRoot, [string]$BucketLabel, [string]$RepoPrefix = '')
         if (-not (Test-Dir $BucketRoot)) { return }
         $files = @(Get-ChildItem -LiteralPath $BucketRoot -Recurse -File -Force -ErrorAction SilentlyContinue)
         $orphanCount = 0
@@ -473,7 +473,8 @@ if ($SourceRepo -and (Test-Dir $SourceRepo)) {
           $topSegment = ($rel -split '\\')[0].ToLowerInvariant()
           if ($junkNamesLower -contains $topSegment) { continue }
           if ($f.Extension -in @('.ps1', '.py', '.md', '.csv')) { continue }
-          if (-not $repoFileSet.Contains($rel)) {
+          $repoRel = $RepoPrefix + $rel
+          if (-not $repoFileSet.Contains($repoRel)) {
             $orphanCount++
             if ($examples.Count -lt 10) { $examples += $rel }
           }
@@ -493,9 +494,9 @@ if ($SourceRepo -and (Test-Dir $SourceRepo)) {
       }
 
       Find-OrphanFiles -BucketRoot $paths['Public'] -BucketLabel 'Public'
-      Find-OrphanFiles -BucketRoot $paths['GeneratedPublic'] -BucketLabel 'GeneratedPublic'
+      Find-OrphanFiles -BucketRoot $paths['GeneratedPublic'] -BucketLabel 'GeneratedPublic' -RepoPrefix ("Generated\Public\{0}\" -f $ModFolder)
       $modsLoca = Join-Path $paths['Mods'] 'Localization'
-      Find-OrphanFiles -BucketRoot $modsLoca -BucketLabel 'Mods\Localization'
+      Find-OrphanFiles -BucketRoot $modsLoca -BucketLabel 'Mods\Localization' -RepoPrefix 'Localization\'
     }
   }
 }
